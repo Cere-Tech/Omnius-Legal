@@ -36,7 +36,6 @@ CereTech / Omnius, currently including:
 - **Omnius Vessara** — portable character-body packets, plus video
   perception for taught, consented casts; design stage.
 - **Omnius Legal** — these unified Terms and Privacy documents.
-- **Kaethera** — a game world in development.
 - **Ember Wilde** — our public AI assistant and community presence,
   including the Discord bot in the Omnius Community server. Ember Wilde
   is clearly an AI, SFW in public spaces, with adult-adjacent spaces
@@ -113,17 +112,41 @@ We may warn, limit, suspend, or remove accounts or content that break
 these terms. Where practical we explain why; serious or illegal abuse
 may be removed immediately.
 
-## A4. Content rules (everywhere)
+## A4. Content and age rules (everywhere)
 
 - **Fictional characters only.** Omnius character tools are built around
   clearly fictional characters. Do not use Omnius to replicate the
   likeness, voice, or identity of a real person without that person's
   clear consent.
-- **No minors, ever, in adult contexts.** Any adult-oriented content or
-  space in Omnius is restricted to fictional adults and to users aged
-  21 or older (see Persona, B1). Content depicting or sexualizing minors
-  is prohibited absolutely and will be removed and reported as required
-  by law.
+- **No minors, ever, in adult contexts.** Content depicting or
+  sexualizing minors is prohibited absolutely and will be removed and
+  reported as required by law.
+- **Generating adult content: 21+.** Using Omnius tools to generate
+  adult content is restricted to users aged 21 or older, and any
+  characters involved must be clearly fictional adults aged 21 or older
+  (see Persona, B1). Adult-adjacent spaces about that generation follow
+  the same 21+ line.
+- **Adult material we do not generate: 18+.** Adult material made by
+  others and merely hosted, sold, or discussed through Omnius (for
+  example an adult game in Freeport, if ever offered) is restricted to
+  users aged 18 or older, clearly marked, and off by default where the
+  service allows that choice. Where the law where you live sets a
+  higher age, the higher age applies.
+- **General-purpose services: any age, except Gather.** SFW
+  general-purpose Omnius tools and services have no Omnius age floor,
+  subject to the law, the rules of any platform they run on, and a
+  parent or guardian's say where that applies. **Gather is 13+** (see
+  B3): social media can harm kids, and we would rather keep younger
+  children off a social platform entirely — even one built to be less
+  predatory than the big networks — than pretend a feed is harmless.
+- **How age is checked.** Age checks use self-attestation plus
+  privacy-preserving signals (for example, an account or payment
+  processor confirming an age band without handing us your documents),
+  and parental consent where the law requires it. We do not ask you to
+  upload identity documents for age checks, and we do not use biometric
+  age estimation (no face scans to guess your age). Minimum ages vary
+  by jurisdiction; where local law requires a higher minimum or a
+  specific consent, that law wins over the numbers above.
 - **Public spaces are SFW by default.** Adult content, where a service
   allows it at all, lives only in clearly marked, age-restricted spaces.
 - You are responsible for content you create or publish through Omnius
@@ -181,6 +204,8 @@ Omnius service provided.
 - **21+ fictional characters.** Every character created, imported, or
   shared through Persona must be a clearly fictional adult aged 21 or
   older. Age-ambiguous characters are not allowed in adult contexts.
+- **Adult generation is 21+.** Only users aged 21 or older may use
+  Persona to generate adult content (see A4).
 - **Adult content, your machine, your rules.** Persona can run locally
   on your own machine or on remote rendering hardware you choose. Adult
   capability is controlled by the SFW switch and PIN/passkey you set.
@@ -223,9 +248,10 @@ Omnius service provided.
   space, which is always opt-in), and what they can be redeemed for are
   stated plainly. Earned credits do not expire. Contributing resources
   is voluntary and can be stopped at any time.
-- **Age boundaries.** Freeport is SFW by default. Adult content, if ever
-  offered, is off by default, clearly marked, and restricted to verified
-  adults (18+ content; 21+ for adult compute participation).
+- **Age boundaries.** Freeport is SFW by default. Adult material made
+  by others, if ever offered, is off by default, clearly marked, and
+  restricted to adults aged 18 or older (see A4). Generating adult
+  content, including adult compute participation, is 21+.
 - **Refunds and preservation.** Refund rules are stated before purchase.
   If Freeport ever shuts down, our commitment is a preservation path for
   purchased DRM-free games rather than a locked door.
@@ -249,10 +275,18 @@ Omnius service provided.
   misinformation campaigns are violations. Politics, where a section
   exists for it, is clearly separated and opt-in. Local/Nearby features
   use location only as you choose to share it (see Privacy Policy).
+- **Gather is 13+.** You must be at least 13 to use Gather, or older
+  where the law where you live requires it, with parental consent where
+  the law requires that too. Social media can harm kids; that floor
+  applies even though Gather is built without predatory ads or data
+  harvesting. Age is checked by self-attestation and
+  privacy-preserving signals — no identity-document upload, no
+  biometric age estimation (see A4).
 - **Gamification is opt-in.** Points, levels, spotlight, and similar
   features are extra fun, off or opt-in by default, never pay-to-win,
   and never required to use Gather normally.
-- **Dating and marketplace sections**, where offered, are adults-only,
+- **Dating and marketplace sections**, where offered, are restricted
+  to users aged 18 or older,
   clearly marked, and bound by the same no-harassment and honesty rules.
   Meet people safely; Omnius is not a party to your offline meetings or
   transactions.
@@ -276,23 +310,185 @@ Omnius service provided.
   model with your own API key, that provider's terms and charges apply,
   and your content goes to that provider only when you choose that lane.
 
-## B5. Kaethera
+## B5. Omnius Tephra
 
-- Kaethera is a game world in development. Until it launches, these
-  terms cover any tests, previews, or community spaces we open.
-- **Accounts and characters.** Your account and characters are yours to
-  play; in-game items, currency, and progression have no real-world cash
-  value unless we explicitly say otherwise in writing.
-- **Fair play.** Cheating, exploiting bugs for advantage, botting, and
-  real-money trading outside approved systems may result in removal from
-  tests or the game.
-- **User creations.** Realm keys, builds, and other creations you make
-  in Kaethera remain yours; by placing them in shared spaces you allow
-  other players to experience them there under the settings you chose.
-- Test access may be wiped, reset, or ended as development requires;
-  we will say so plainly when that is the case.
+*Design / early stage. Tephra is the public name; "Emberstorm" is an
+intended future name only, pending clearance, and is not the name of a
+launched service.*
 
-## B6. Ember Wilde and community spaces
+- **AI-DJ radio.** Tephra stations are streamed radio run by AI DJ
+  personas under the station owner's settings. AI DJs are disclosed as
+  AI — no Tephra DJ will claim to be human. Ember Wilde, where she
+  appears, is clearly an AI and SFW in public spaces.
+- **Music licensing.** A station may only play music it has the rights
+  to play: AI-generated and independent music submitted with the
+  creator's permission, or other music under a license that covers
+  streaming. Submitting a track means you attest you have the rights to
+  submit it. Mainstream catalog music is played only under an
+  applicable license, never on the assumption that nobody will mind.
+- **Statistics and royalties (design).** Our design counts listening,
+  not listeners: measured plays and listening time, reported in
+  aggregate, drive a published royalty split (current design: 60%
+  measured performance, 25% ensemble, 15% music composition), with
+  accuracy tiers stated plainly where measurement is estimated rather
+  than exact. Until a station publishes its royalty terms, no royalty
+  amount is promised; when terms are published, they apply as written
+  and are not changed retroactively on plays already counted.
+- **Streamer Mode.** Streamers may opt in to a now-playing overlay.
+  Each track carries its stated rights for Live, VOD, Clips, and
+  Monetized use; check the label for your use and follow your
+  streaming platform's rules. The label is our best statement of the
+  rights we were given — it cannot protect a use outside the label, or
+  a track a submitter had no rights to submit (tell us and we will act
+  on it).
+- **Local-business ads.** Stations may carry clearly labeled ads for
+  local businesses. Ads are not targeted from harvested personal data,
+  and advertisers are responsible for the truth of their claims.
+- **Station owners** are responsible for their station's programming,
+  settings, and ads. Stations are SFW by default; any adult-marked
+  programming follows the age rules in A4.
+
+## B6. Omnius SongSense
+
+*Design / early stage.*
+
+- **What SongSense makes.** SongSense translates music into a
+  time-aligned analysis packet — notes, timing, structure, timed
+  lyrics, affect, and similar description — that AI systems can take
+  in. A packet is analysis and description of a track, not a copy of
+  the recording and not a substitute for it.
+- **Copyright.** Making or holding a packet gives you no rights in the
+  underlying music. Do not use SongSense to redistribute recordings,
+  lyrics, or other copyrighted material you have no rights to, or to
+  reconstruct a track in order to pass it off or share it as the
+  original. Packets you create from music you own are yours, subject
+  to the rights in the underlying music.
+- **Uploads and rights attestation.** Only upload or submit music you
+  own, have permission to analyze, or otherwise have a lawful basis to
+  submit. Submitting music means you attest that is true.
+- **Takedown.** Rights holders who believe a packet or upload infringes
+  their rights can contact legal@omni.us.org with enough detail to
+  identify the material. We will review, and remove or disable access
+  to material that infringes; repeat infringement can end your access.
+- **Sharing packets.** You choose what packets you share and with whom.
+  A packet shared with an AI system or another service is handled
+  under that system's terms from there.
+
+## B7. Omnius Maxivisor
+
+*Design stage. This section describes the intended service; it applies
+as Maxivisor becomes available.*
+
+- **Identity and sign-in.** Maxivisor is the account and identity layer
+  for Omnius — one login across services, and eventually "Sign in with
+  Omnius" for third parties — built on standard protocols (OIDC/OAuth2
+  and WebAuthn/passkeys) around a small, hardened identity core. A
+  third party you sign in to receives only the account details you
+  approve for that sign-in.
+- **Credentials.** Passkeys are preferred where supported. Keep your
+  credentials and recovery methods to yourself; you are responsible
+  for activity under your account. Tell us promptly if you believe
+  your account is compromised.
+- **Internal credits.** Credits are an internal ledger balance for use
+  inside Omnius services. They are not cryptocurrency, not money in a
+  bank account, and there is no cash-out: credits cannot be withdrawn
+  as cash or exchanged outside Omnius. What credits cost, how they are
+  earned, and what they can be spent on are stated plainly in the
+  service that uses them. The ledger is append-only, so balances can
+  be audited rather than quietly rewritten.
+- **Payments.** Card and other payments are handled by payment
+  processors on their hosted pages. We never store your card number.
+  The processor's terms apply to the payment itself; refund rules for
+  a purchase are stated by the selling service before you pay.
+- **Messaging.** Maxivisor messaging modules let users and staff
+  contact each other. The core conduct rules (A3) apply: no harassment,
+  spam, or deception. We access message content only as needed for
+  safety reports, legal requirements, or support you request.
+- **Admin.** Staff and admin access is least-privilege and audited.
+  Admin actions that affect your account (limits, suspension, bans)
+  are explained where practical, and export of your own creations is
+  provided where lawful, so enforcement is not a hostage situation.
+- **Age assurance.** Where a service needs an age check, Maxivisor
+  records the minimum evidence that satisfies the requirement — an age
+  band or a yes/no result from self-attestation and privacy-preserving
+  signals, with parental consent where the law requires it. No
+  identity-document upload, no biometric age estimation (see A4).
+- **Security incidents.** If we learn of a security incident affecting
+  your account or data, we will disclose it plainly, notify affected
+  users where practical and required, and say what happened and what
+  we are doing about it.
+
+## B8. Omnius Collab
+
+*Design stage. This section describes the intended service; it applies
+as Collab becomes available.*
+
+- **What Collab is.** Collab is the secure go-between connecting Omnius
+  backends and frontends, so systems and content can be added, removed,
+  and modified in a controlled way across hosts and components.
+- **AI operators, by grant only.** Collab can be operated by humans and
+  by AI assistants (for example Ember, ChatGPT, Gemini, or Claude)
+  acting under capability-scoped grants: each grant names what the
+  operator may do, where, and for how long, and sensitive actions stay
+  approval-gated — the operator proposes, a human approves. No grant,
+  no access; there is no standing all-powerful AI access.
+- **Your responsibility for your grants.** If you approve a grant, you
+  are responsible for the scope you approved and for reviewing it.
+  Keep scopes as narrow as the job allows, set expiries, and revoke
+  grants you no longer need. Actions taken inside a grant you approved
+  are treated as actions you authorized; actions outside a grant are a
+  violation and a security incident (see B7).
+- **Audit logs.** Collab actions are logged — who or what acted, under
+  which grant, what changed, and when — so changes can be reviewed and
+  undone where possible. Do not attempt to bypass approval gates or
+  audit logging.
+- **Secrets handling.** Never paste passwords, tokens, or keys into
+  chat, tickets, or logs. Secrets live in secure credential storage,
+  are scoped to the smallest job that needs them, and are rotated or
+  revoked when a grant ends or a leak is suspected. Collab must not
+  print, export, or hand a secret to an operator that does not need it.
+- **Third-party AI providers.** Where an operator is a third-party AI
+  service, that provider's terms apply to its side, and only the data
+  needed for the granted task is sent to it.
+
+## B9. Omnius Vessara
+
+*Design stage. This section describes the intended service; it applies
+as Vessara becomes available.*
+
+- **Body packets.** Vessara packages a character's body — skeleton,
+  mesh, morphs, materials, hair, garments, rig, recipe, and its
+  license and provenance — as a portable packet other Omnius services
+  can consume. Packets belong to their creator under the license they
+  set; respect that license and keep credit and provenance attached.
+  Characters must be clearly fictional; adult contexts and adult
+  generation follow A4 and B1 (21+).
+- **Vessara Watch (perception).** Watch turns video into a perception
+  packet — shots, scenes, keyframes, pose tracks, and narrative
+  description — with audio handled by SongSense. A perception packet
+  is description, not a copy of the video, and gives you no rights in
+  the underlying material. Only submit video you own, have permission
+  to analyze, or otherwise have a lawful basis to submit.
+- **Cast bibles and taught identity.** Watch can be taught a cast from
+  a portable cast bible so it can follow characters across scenes.
+  Character identity is primary: it learns "this character," not "this
+  real person." A real person's identity may only be taught by that
+  person themselves or with their clear consent. Taught identity data
+  is deletable, and consent can be withdrawn, which ends its use.
+- **No biometric stranger identification.** Do not use Vessara to
+  identify, track, or build biometric templates of people who have not
+  consented to be taught. Identifying strangers is a violation, full
+  stop.
+- **Reference-to-asset extraction.** Poses, animation, garment recipes,
+  hair parameters, and camera or lighting setups may be extracted only
+  from reference material you are licensed or otherwise lawfully
+  entitled to use, and submitting reference means you attest that is
+  true. Extraction must not replicate a real person's likeness or a
+  branded design. Every extracted asset carries its provenance — where
+  it came from and under what rights — and infringing material is
+  subject to takedown as in B6.
+
+## B10. Ember Wilde and community spaces
 
 - **What Ember Wilde does.** Ember Wilde greets members, answers questions about
   Omnius projects, posts release announcements, helps celebrate

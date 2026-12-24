@@ -11,7 +11,8 @@
 > their own privacy policies for their handling of your data. Some
 > Omnius services are released, some are in development, and some exist
 > today only as designs; Part A applies to every service, and a Part B
-> section is added for a service as it becomes available.
+> section describes that service; design-stage services are marked as
+> such.
 
 ## The short version
 
@@ -86,9 +87,10 @@ Where a service needs an account, we collect the minimum to operate it:
 a username, a contact method for account recovery, and credentials
 stored using standard secure practices (passwords are never stored in
 plain text; passkeys are preferred where supported). We do not require
-social-media login, and we do not ask for identity documents unless a
-specific legal or age-assurance requirement makes it necessary — in
-which case we say so, and why, before you provide anything.
+social-media login, and we do not ask you to upload identity documents
+for age checks (see A6). If some other specific legal requirement ever
+makes identity evidence necessary, we say so, and why, before you
+provide anything.
 
 ## A4. Retention and deletion
 
@@ -117,12 +119,26 @@ Discord messages); use those platforms' own tools for those.
 
 ## A6. Children and age boundaries
 
-Omnius services are not directed at children, and we do not knowingly
-collect personal data from anyone under 13 (or the minimum age in their
-country). Adult-oriented spaces are restricted to people aged 21 or
-older; other adult-marked content follows the age stated in its service
-section. If you believe a child has provided us data, contact us and we
-will delete it.
+Our age policy (see Terms A4) is: generating adult content is 21+;
+adult material we do not generate is 18+; SFW general-purpose services
+have no Omnius age floor; and **Gather, our social platform, is 13+** —
+social media can harm kids, so younger children stay off it entirely,
+even though Gather is built without predatory ads or data harvesting.
+
+For data collection, the under-13 floor is this: we do not knowingly
+collect personal data from anyone under 13 (or the higher minimum age
+in their country, where one applies), except with parental consent
+where the law allows and requires it. Local-first tools that need no
+account collect nothing from anyone, of any age. Where local law
+requires parental consent for older children too, we follow that law;
+minimum ages and consent rules vary by jurisdiction.
+
+Age checks use self-attestation plus privacy-preserving signals, and
+we store the minimum evidence — an age band or a yes/no result, not
+your documents. We do not ask for identity-document uploads for age
+checks, and we do not use biometric age estimation. If you believe a
+child has provided us data outside these rules, contact us and we will
+delete it.
 
 ## A7. Security
 
@@ -151,10 +167,11 @@ say plainly what happened.
   under the license you set, SFW in public listings. Private characters
   are not uploaded by us; if you share a package file yourself, that is
   your choice.
-- **Age assurance.** Any future hosted/public Persona service with adult
-  capability will require age assurance before adult access, using the
-  least invasive method that satisfies the law, stated plainly in
-  advance.
+- **Age assurance.** Any future hosted/public Persona service with
+  adult capability will require age assurance before adult access
+  (21+, see A6): self-attestation plus privacy-preserving signals, the
+  minimum evidence stored, no identity-document upload, and no
+  biometric age estimation, stated plainly in advance.
 
 ## B2. Omnius Freeport
 
@@ -189,8 +206,13 @@ say plainly what happened.
   their own privacy practices. Content you send to another instance is
   visible under that instance's rules; we label where content travels
   where practical.
-- **Dating/marketplace**, where offered, shows only what you put in
-  those profiles, to the audiences you choose.
+- **Dating/marketplace**, where offered (18+), shows only what you put
+  in those profiles, to the audiences you choose.
+- **Age floor.** Gather is 13+ (older where local law requires, with
+  parental consent where the law requires it). We store only the
+  minimum age evidence — an age band or yes/no result from
+  self-attestation and privacy-preserving signals — never identity
+  documents or biometric age estimates (see A6).
 
 ## B4. Omnius Beatstorm
 
@@ -203,17 +225,122 @@ say plainly what happened.
 - **Your catalog.** Songs you publish through Beatstorm are public
   under the settings you choose; drafts stay private.
 
-## B5. Kaethera
+## B5. Omnius Tephra
 
-- **Game data.** Account, character, inventory, and progression data are
-  stored so the game can function and persist. Gameplay logs for
-  anti-cheat and bug fixing are minimal and short-lived.
-- **Voice/text chat**, where offered, is not recorded by us by default;
-  reports may include the reported content for moderation review.
-- **Tests.** Test-phase data may be wiped as development requires; we
-  will say so plainly.
+*Design / early stage. Tephra is the public name; "Emberstorm" is an
+intended future name only, pending clearance.*
 
-## B6. Ember Wilde and community spaces
+- **Listening statistics.** Royalty and station statistics are designed
+  to count listening, not listeners: plays and listening time measured
+  and reported in aggregate. We do not build listening dossiers or
+  advertising profiles from what you hear.
+- **Streamer Mode.** The now-playing overlay is opt-in. It shows track
+  and rights-label information you choose to display; turning it off
+  stops it.
+- **Ads.** Local-business ads are not targeted from harvested personal
+  data. At most, a station knows the coarse context it already serves
+  (for example, which station you are listening to).
+- **Requests and DJ interaction.** Requests or messages you send a
+  station are visible to that station's owner and its AI DJ, and are
+  kept only as long as needed to run the station and handle abuse.
+  AI DJs are disclosed as AI; Ember Wilde, where she appears, is
+  clearly an AI and SFW in public spaces.
+
+## B6. Omnius SongSense
+
+*Design / early stage.*
+
+- **Uploads and packets.** Music and lyrics you submit for analysis,
+  and the packets derived from them, are stored to provide the service
+  to you. A packet is analysis and description of a track; it is not
+  published or shared by us unless you share it.
+- **Local where possible.** Where analysis runs on your own machine,
+  your music never leaves it. Hosted analysis is labeled, and your
+  upload goes to that provider only for that analysis.
+- **Rights and takedown records.** If a rights holder files a takedown
+  request, we keep the correspondence and the outcome as long as needed
+  to handle the dispute and repeat-infringement checks.
+- **Deletion.** You can ask us to delete your uploads and packets;
+  deletion follows A4.
+
+## B7. Omnius Maxivisor
+
+*Design stage. This section describes the intended service; it applies
+as Maxivisor becomes available.*
+
+- **Identity data, minimum necessary.** Account identifiers, a contact
+  method for recovery, and the account details you approve sharing
+  when you use "Sign in with Omnius" with a third party. That third
+  party receives only what you approved for that sign-in.
+- **Credentials.** Passkey public keys are stored so sign-in can work;
+  passwords, where used at all, are never stored in plain text. We
+  never receive or store your card number — payments run on payment
+  processors' hosted pages, and we keep only the transaction record
+  (amount, service, processor reference) needed for receipts, refunds,
+  and accounting.
+- **Credits ledger.** Credit balances and transactions are recorded in
+  an append-only ledger tied to your account, so your balance can be
+  shown and audited. Credits are internal only — no cryptocurrency,
+  no cash-out.
+- **Messaging.** Message content is stored to deliver it. We access it
+  only as needed for safety reports, legal requirements, or support
+  you request; it is not mined for advertising.
+- **Admin and audit.** Staff access is least-privilege and logged.
+  Admin audit logs record who did what to which account and when, and
+  are kept as long as needed for accountability and dispute handling.
+- **Age assurance.** Only the minimum evidence is stored: an age band
+  or yes/no result from self-attestation and privacy-preserving
+  signals, plus parental-consent records where the law requires them.
+  No identity-document uploads, no biometric age estimation (see A6).
+- **Security incidents.** If a breach affects your data, we notify
+  affected users where practical and required, and say plainly what
+  happened (see A7).
+
+## B8. Omnius Collab
+
+*Design stage. This section describes the intended service; it applies
+as Collab becomes available.*
+
+- **Grants and audit logs.** Collab records each capability-scoped
+  grant (who or what AI operator, what scope, who approved it, expiry)
+  and an audit log of actions taken under it. These records exist so
+  changes can be reviewed and undone, and are kept as long as needed
+  for accountability and dispute handling.
+- **AI operator data flow.** Where an operator is a third-party AI
+  service (for example ChatGPT, Gemini, or Claude), only the data
+  needed for the granted, approved task is sent to that provider,
+  under its terms. Ember acting through Collab is bound by the same
+  grant and logging rules.
+- **Secrets.** Passwords, tokens, and keys live in secure credential
+  storage, never in chat logs, tickets, audit logs, or public code.
+  Audit logs record that a secret was used, never its value.
+
+## B9. Omnius Vessara
+
+*Design stage. This section describes the intended service; it applies
+as Vessara becomes available.*
+
+- **Body packets.** Character-body packets you create are yours and
+  portable. Private packets are not uploaded by us; packets you publish
+  are public under the license and provenance you set.
+- **Watch uploads.** Video you submit for perception analysis, and the
+  packets derived from it (shots, keyframes, pose tracks, narrative),
+  are stored to provide the service to you and are not published or
+  shared by us unless you share them. Local analysis, where offered,
+  keeps video on your own machine.
+- **Cast bibles and taught identity.** Taught-identity data is stored
+  only for casts you teach, character identity first. A real person's
+  identity is taught only by that person or with their clear consent,
+  and the data is deletable — withdrawing consent ends its use and the
+  taught data is deleted on request.
+- **No biometric stranger identification.** We do not build biometric
+  templates of, or identify, people who have not consented to be
+  taught, and Vessara must not be used to do so.
+- **Extraction provenance.** Assets extracted from licensed reference
+  carry provenance records (source and rights basis) so their origin
+  can be checked and takedown requests handled.
+
+## B10. Ember Wilde and community spaces
 
 - **What Ember Wilde can see.** In a Discord server, Ember Wilde can view channels
   her role can view. In practice she reads messages that mention or
