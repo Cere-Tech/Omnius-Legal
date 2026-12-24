@@ -120,8 +120,11 @@ Discord messages); use those platforms' own tools for those.
 ## A6. Children and age boundaries
 
 Our age policy (see Terms A4) is: generating adult content is 21+;
-adult material we do not generate is 18+; SFW general-purpose services
-have no Omnius age floor; and **Gather, our social platform, is 13+** —
+adult material we do not generate is 18+; verified SFW generated
+content and SFW general-purpose services have no Omnius age floor
+(publicly displayed generated content reported as not actually SFW is
+always removed from public display pending review, and reinstated
+only if verified SFW); and **Gather, our social platform, is 13+** —
 social media can harm kids, so younger children stay off it entirely,
 even though Gather is built without predatory ads or data harvesting.
 

@@ -132,6 +132,11 @@ may be removed immediately.
   users aged 18 or older, clearly marked, and off by default where the
   service allows that choice. Where the law where you live sets a
   higher age, the higher age applies.
+- **Verified SFW generated content: any age.** Generated content that
+  is verified SFW (safe for work / all-ages appropriate) may be created
+  and viewed at any age, subject to the law and any service-specific
+  floor (for example, Gather is 13+). The 21+ line applies to adult
+  generation, not to verified SFW generation.
 - **General-purpose services: any age, except Gather.** SFW
   general-purpose Omnius tools and services have no Omnius age floor,
   subject to the law, the rules of any platform they run on, and a
@@ -149,6 +154,11 @@ may be removed immediately.
   specific consent, that law wins over the numbers above.
 - **Public spaces are SFW by default.** Adult content, where a service
   allows it at all, lives only in clearly marked, age-restricted spaces.
+- **Reports that public content is not SFW: removed first.** If
+  publicly displayed generated content is reported as not actually SFW,
+  it is always removed from public display pending review, and
+  reinstated only if verified SFW. Removal from public display is not
+  a finding against the creator; it is the default while we check.
 - You are responsible for content you create or publish through Omnius
   services, and you must have the rights to anything you upload.
 
