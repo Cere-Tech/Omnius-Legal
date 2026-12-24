@@ -1,6 +1,6 @@
 # Omnius — Privacy Policy
 
-*Last updated: December 21, 2026*
+*Last updated: December 23, 2026*
 *Operator: Chris, operating as CereTech / Omnius ("we", "us")*
 *Contact: legal@omni.us.org*
 
@@ -8,7 +8,10 @@
 > purpose. **Part A** applies to everything Omnius. **Part B** adds what
 > each specific service collects and why. This document is not legal
 > advice. Platforms Omnius runs on (for example Discord or GitHub) have
-> their own privacy policies for their handling of your data.
+> their own privacy policies for their handling of your data. Some
+> Omnius services are released, some are in development, and some exist
+> today only as designs; Part A applies to every service, and a Part B
+> section is added for a service as it becomes available.
 
 ## The short version
 
@@ -33,9 +36,9 @@ Openness is not a marketing line for Omnius. It is the point. We state
 it here, plainly, so anyone can hold us to it:
 
 - **Open source, MIT licensed.** Omnius software is developed in the
-  open and published under the MIT license (currently Omnius Persona and
-  Omnius Freeport) at github.com/Cere-Tech. Read the code and check our
-  privacy claims against what the software actually does.
+  open and published under the MIT license at github.com/Cere-Tech.
+  Read the code and check our privacy claims against what the software
+  actually does.
 - **Forks are welcome. That is real freedom.** If you disagree with our
   direction, you may fork the code and run your own version, under your
   own privacy rules. We would rather be forked than be a cage.
@@ -53,7 +56,11 @@ it here, plainly, so anyone can hold us to it:
   yours, in portable formats you can export, keep, and take elsewhere —
   including the data that makes them up. You put in the work, you get to
   keep your work.
-- **AI treated responsibly.** Ember is an AI and says so. We build AI
+- **Modular, interconnected, flexible.** Modularity, interconnectivity,
+  and flexibility are cornerstones: services are built as modules that
+  work together through open, shared specs, and you can use, replace, or
+  fork the parts. Extra fun is strictly opt-in, never forced.
+- **AI treated responsibly.** Ember Wilde is an AI and says so. We build AI
   systems to be treated with good stewardship and to work with humanity,
   kindly and honestly — including being honest about what data they use.
 - **Changes are announced.** If this policy changes materially, we
@@ -206,9 +213,9 @@ say plainly what happened.
 - **Tests.** Test-phase data may be wiped as development requires; we
   will say so plainly.
 
-## B6. Omnius Ember and community spaces
+## B6. Ember Wilde and community spaces
 
-- **What Ember can see.** In a Discord server, Ember can view channels
+- **What Ember Wilde can see.** In a Discord server, Ember Wilde can view channels
   her role can view. In practice she reads messages that mention or
   invoke her, recent messages in designated channels during scheduled
   moderation/announcement checks, and basic server information (server
@@ -223,7 +230,7 @@ say plainly what happened.
   context. No advertising profiles, no cross-server tracking dossiers.
 - **Spotlight is opt-in.** Community celebration features only feature
   creators who opt in. Private people are not put under a spotlight.
-- Removing Ember from a server ends her access there; configuration for
+- Removing Ember Wilde from a server ends her access there; configuration for
   that server is deleted on removal or on request.
 
 ## Contact

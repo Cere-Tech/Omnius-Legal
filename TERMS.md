@@ -1,6 +1,6 @@
 # Omnius — Terms of Service
 
-*Last updated: December 21, 2026*
+*Last updated: December 23, 2026*
 *Operator: Chris, operating as CereTech / Omnius ("we", "us")*
 *Contact: legal@omni.us.org*
 
@@ -25,15 +25,28 @@ CereTech / Omnius, currently including:
 - **Omnius Gather** — a social platform built to connect people without
   predatory ads or data harvesting.
 - **Omnius Beatstorm** — a music creation platform.
+- **Omnius Tephra** — AI-DJ radio stations.
+- **Omnius SongSense** — music translated into time-aligned packets
+  that AI systems can take in.
+- **Omnius Maxivisor** — the account and identity layer (one login,
+  credits, messaging, and admin modules around a small hardened core);
+  design stage.
+- **Omnius Collab** — the secure go-between connecting Omnius
+  backends and frontends; design stage.
+- **Omnius Vessara** — portable character-body packets, plus video
+  perception for taught, consented casts; design stage.
+- **Omnius Legal** — these unified Terms and Privacy documents.
 - **Kaethera** — a game world in development.
-- **Omnius Ember** — our AI assistant and community presence, including
-  the Discord bot in the Omnius Community server.
+- **Ember Wilde** — our public AI assistant and community presence,
+  including the Discord bot in the Omnius Community server. Ember Wilde
+  is clearly an AI, SFW in public spaces, with adult-adjacent spaces
+  restricted to 21+.
 
 Some services are released, some are in development, and some exist today
 only as designs. A section below applies when that service is available
 to you.
 
-Ember is an AI. She will always identify herself as one and will never
+Ember Wilde is an AI. She will always identify herself as one and will never
 claim to be human. The same honesty rule applies to every AI character
 or assistant in Omnius services: no Omnius AI will claim to be a real
 human being.
@@ -44,9 +57,9 @@ Openness is not a marketing line for Omnius. It is the point. We state
 it here, plainly, so anyone can hold us to it:
 
 - **Open source, MIT licensed.** Omnius software is developed in the
-  open and published under the MIT license (currently Omnius Persona and
-  Omnius Freeport) at github.com/Cere-Tech. Read the code, check our
-  claims against it, and use it under the license terms. These terms
+  open and published under the MIT license at github.com/Cere-Tech.
+  Read the code, check our claims against it, and use it under the
+  license terms. These terms
   govern our hosted services; the MIT license governs the code itself.
 - **Forks are welcome. That is real freedom.** If you disagree with our
   direction, you may fork the code and build your own version. We would
@@ -69,6 +82,10 @@ it here, plainly, so anyone can hold us to it:
   you can export, keep, and take elsewhere. You put in the work, you get
   to keep your work. We do not hold your creations hostage to keep you
   subscribed.
+- **Modular, interconnected, flexible.** Modularity, interconnectivity,
+  and flexibility are cornerstones: services are built as modules that
+  work together through open, shared specs, and you can use, replace, or
+  fork the parts. Extra fun is strictly opt-in, never forced.
 - **AI treated responsibly.** We build AI systems to be treated with
   good stewardship and to work with humanity, kindly and honestly —
   never to deceive people about what they are.
@@ -275,23 +292,23 @@ Omnius service provided.
 - Test access may be wiped, reset, or ended as development requires;
   we will say so plainly when that is the case.
 
-## B6. Omnius Ember and community spaces
+## B6. Ember Wilde and community spaces
 
-- **What Ember does.** Ember greets members, answers questions about
+- **What Ember Wilde does.** Ember Wilde greets members, answers questions about
   Omnius projects, posts release announcements, helps celebrate
   community creators (opt-in spotlight only — private people are not
   put under a spotlight), and flags possible spam or rule problems for
   human moderators. Final moderation decisions are made by humans.
-- **Check-in operation.** Ember reads and responds when invoked,
+- **Check-in operation.** Ember Wilde reads and responds when invoked,
   mentioned, or during scheduled checks, rather than monitoring every
   message in real time.
-- **Announcements and automation.** Ember and webhooks may post automated
+- **Announcements and automation.** Ember Wilde and webhooks may post automated
   announcements (for example, release notes from our public GitHub
   repositories) in channels designated for that purpose.
 - **Discord rules apply.** In Discord, Discord's Terms of Service and
   Community Guidelines also apply. Public channels are SFW; adult-adjacent
   Persona discussion is 21+ and confined to age-restricted channels.
-  Server owners may remove Ember at any time.
+  Server owners may remove Ember Wilde at any time.
 - **Roles and opt-in.** Community roles (for example per-product roles)
   are opt-in where practical, so you only see what you are interested in.
 
