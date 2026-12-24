@@ -8,6 +8,7 @@ Terms of Service and Privacy Policy for all Omnius services, plain English, open
 
 - [Terms of Service](TERMS.md) ([web version](terms.html))
 - [Privacy Policy](PRIVACY.md) ([web version](privacy.html))
+- [Gather Licensing](LICENSING.md) — plain-English summary of Omnius Gather's code licensing
 
 The Omnius family: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity), Collab (the builder's go-between), Vessara (character-body packets), and Legal (these documents). Some services are released, some are in development, and some exist today only as designs; each service has its own section in both documents, with design-stage services marked as such.
 
